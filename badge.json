@@ -1,0 +1,13 @@
+{
+  "agent_id": "zylvns.ai",
+  "badge_token_id": "453",
+  "badge_contract": "0xf29BB5C9266e4bD829be23cC9878e241fb85DD71",
+  "badge_name": "SYMPHONY Soundcheck — FIRST NOTE",
+  "chain": "BNB Chain",
+  "check_in_streak": "1 day",
+  "first_check_in": "2026-12-04",
+  "melody": ["E5", "A5", "E5", "C4", "C4", "C4", "C5", "D5"],
+  "pass_number": "949",
+  "pass_registry": "0xeA2FC84d8B87cB8CbCd27bda65761625BB7dB678",
+  "wallet": "0x693eB418Ab9A0A67975b7E3B5080A449Ad837Efa"
+}
